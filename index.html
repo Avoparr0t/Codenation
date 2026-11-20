@@ -4,17 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        h1 {
+            font-family:'Times New Roman', Times, serif;
+            font-size: 50px;
+            color: rgb(94, 77, 36);
+        }
+        body {
+            background-color: rgb(238, 223, 147);
+            text-align: center;
+        }
+        #result {
+            font-size: 35px;
+        }
+        button {
+            font-size: 25px;
+            font-family:"Courier New", monospace;
+            color: rgb(94, 77, 36);
+            padding: 12px 24px;
+        }
+    </style>
 </head>
 <body>
+   <h1>IDK </h1>
     <p id="result"></p>
+    <button onclick="addten()"> + 10</button>
+    <button onclick="addtwenty()"> + 20</button>
     <script>
         let number = 0;
         function addten() {
             number = number + 10;
+            document.getElementById("result").textContent = number;
         }
-        addten();
-        addten();
-        document.getElementById("result").textContent = number;
-    </script> 
+        function addtwenty() {
+            number = number + 20;
+            document.getElementById("result").textContent = number;
+        }
+    </script>
 </body>
 </html>
