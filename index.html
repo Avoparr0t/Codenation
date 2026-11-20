@@ -6,10 +6,15 @@
     <title>Document</title>
 </head>
 <body>
-<script>
-
-    alert(5+5);
-    alert(true || false);
-</script> 
+    <p id="result"></p>
+    <script>
+        let number = 0;
+        function addten() {
+            number = number + 10;
+        }
+        addten();
+        addten();
+        document.getElementById("result").textContent = number;
+    </script> 
 </body>
 </html>
