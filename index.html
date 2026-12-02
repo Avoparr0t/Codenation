@@ -27,20 +27,51 @@
     </style>
 </head>
 <body>
-   <h1>IDK </h1>
+   <h1>Rock, Paper, Scissors? </h1>
     <p id="result"></p>
-    <button onclick="addten()"> + 10</button>
-    <button onclick="addtwenty()"> + 20</button>
+    <button onclick="rock()"> Rock</button>
+    <button onclick="paper()"> Paper</button>
+    <button onclick="scissors()"> Scissors</button>
     <script>
-        let number = 0;
-        function addten() {
-            number = number + 10;
-            document.getElementById("result").textContent = number;
+        function rock() {
+            document.getElementById("result").textContent = "You chose Rock! The computer chose " + computerChoice() + ".";
+            let computer = computerChoice();
+            if (computer ==="Rock") {
+                document.getElementById("result").textContent += " It's a tie!";
+            } else if (computer === "Paper") {
+                document.getElementById("result").textContent += " You lose!";
+            } else {
+                document.getElementById("result").textContent += " You win!";
+            }
         }
-        function addtwenty() {
-            number = number + 20;
-            document.getElementById("result").textContent = number;
+        function paper() {
+            document.getElementById("result").textContent = "You chose Paper! The computer chose " + computerChoice() + ".";
+            let computer = computerChoice();
+            if (computer ==="Paper") {
+                document.getElementById("result").textContent += " It's a tie!";
+            } else if (computer === "Scissors") {
+                document.getElementById("result").textContent += " You lose!";
+            } else {
+                document.getElementById("result").textContent += " You win!";
+            }
         }
+        function scissors() {
+            document.getElementById("result").textContent = "You chose Scissors! The computer chose " + computerChoice() + ".";
+            let computer = computerChoice();
+            if (computer ==="Scissors") {
+                document.getElementById("result").textContent += " It's a tie!";
+            } else if (computer === "Rock") {
+                document.getElementById("result").textContent += " You lose!";
+            } else {
+                document.getElementById("result").textContent += " You win!";
+            }
+        }
+        function computerChoice() {
+            let choices = ["Rock", "Paper", "Scissors"];
+            let randomchoice = Math.floor(Math.random() * choices.length);
+            return choices[randomchoice];
+        }
+        
     </script>
 </body>
 </html>
